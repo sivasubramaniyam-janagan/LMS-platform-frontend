@@ -1,1 +1,33 @@
 @import "tailwindcss";
+
+@theme {
+    --color-primary: #160B2E;
+    --color-secondary: #7C3AED;
+    --color-accent: #D946EF;
+}
+
+/* Global Thin Scrollbar */
+* {
+    scrollbar-width: thin;
+    scrollbar-color: #7C3AED #160B2E;
+}
+
+/* Chrome, Edge, Safari */
+::-webkit-scrollbar {
+    width: 5px;
+    height: 5px;
+}
+
+::-webkit-scrollbar-track {
+    background: #160B2E;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #7C3AED;
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #D946EF;
+}
+

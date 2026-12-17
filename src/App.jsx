@@ -1,17 +1,22 @@
-import { useState } from 'react'
-import heroImg from './assets/hero.png'
-import reactLogo from './assets/react.svg'
-import viteLogo from './assets/vite.svg'
-import LandingPage from './pages/landingpage.jsx'
 import './App.css'
 import { Route, Routes } from 'react-router-dom'
+import Homepage from './pages/homepage.jsx'
+import LoginPage from './pages/auth/loginpage.jsx'
+import RegisterPage from './pages/auth/register.jsx'
+import { ToastContainer } from "react-toastify";
+import "react-toastify/dist/ReactToastify.css";
+import StudentDashBoard from './pages/student/dashboard.jsx'
 
 function App() {
 
   return (
-    <div className="h-screen flex w-screen items-center justify-center bg-gradient-to-r from-[#1e3a8a] to-[#2563eb]">
+    <div className="h-screen  flex flex-col items-center justify-center ">
+      <ToastContainer position="top-center" autoClose={2000} theme="light"/>
       <Routes>
-        <Route path="/" element={<LandingPage />} />
+        <Route path="/" element={<Homepage />} />
+        <Route path="/Login" element={<LoginPage />} />
+        <Route path="/Register" element={<RegisterPage />} />
+        <Route path="/StudentDashboard/*" element={<StudentDashBoard/>} />
 
       </Routes>
     </div>
