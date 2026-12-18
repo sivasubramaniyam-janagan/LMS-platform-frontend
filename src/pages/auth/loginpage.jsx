@@ -38,7 +38,7 @@ export default function LoginPage() {
     
 
     return (
-    <div className="w-full h-full flex bg-[url(bg.png)] bg-cover bg-center text-white  ">
+    <div className="w-full h-full flex bg-[url(/bg.png)] bg-cover bg-center text-white  ">
         <div className="w-1/2 h-full flex items-center justify-center">
             <div className="flex flex-col gap-5 items-center justify-center rounded-lg p-8 backdrop-blur-sm bg-black/30 text-white border border-white">
                 <h1 className="text-2xl font-semibold">Login</h1>

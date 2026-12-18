@@ -2,7 +2,7 @@ import { Link } from "react-router-dom";
 
 export default function LandingPage() {
   return (
-    <div className="w-full h-full flex bg-[url(bg.png)] bg-cover bg-center">
+    <div className="w-full h-full flex bg-[url(/bg.png)] bg-cover bg-center">
            
         <div className="flex flex-col items-center justify-center text-center text-white w-1/2 h-full">
             <div className="flex flex-col gap-5 items-center justify-center rounded-lg p-8">
