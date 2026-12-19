@@ -7,7 +7,7 @@ export default function LandingPage() {
         <div className="flex flex-col items-center justify-center text-center text-white w-1/2 h-full">
             <div className="flex flex-col gap-5 items-center justify-center rounded-lg p-8">
                 <h1 className="text-5xl font-bold font-serif">
-                    Learn Without Limits
+                    ...Learn Without Limits...
                 </h1>
 
                 <h2 className="text-3xl font-semibold font-serif">
